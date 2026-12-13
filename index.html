@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow,noarchive"><meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; connect-src 'self'; img-src 'self' data:; script-src 'self'; style-src 'self'; base-uri 'none'; object-src 'none'; form-action 'none'">
+<meta name="theme-color" content="#12382e"><title>Grant Desk · RODDY</title>
+<link rel="icon" href="./favicon.svg"><link rel="stylesheet" href="./style.css"><script defer src="./app.js"></script>
+</head>
+<body>
+<header><div class="wrap header"><div class="brand"><img src="./favicon.svg" width="35" height="35" alt=""><strong>RODDY</strong><span>Grant Desk</span></div><button id="lock" class="quiet" hidden>Lock workspace</button></div></header>
+<main class="wrap">
+<section id="gate" class="gate">
+<div class="login"><div class="overline">PRIVATE WORKSPACE</div><h1>Grant Desk</h1><p>Funding opportunities for RODDY Field Services and RODDY.world.</p>
+<form id="unlock"><label for="pass">Workspace password</label><input id="pass" type="password" required autocomplete="current-password" maxlength="512"><button class="primary" type="submit">Unlock grant list</button><p class="error" id="error" role="status" aria-live="polite"></p></form><noscript>Enable JavaScript to unlock the encrypted list.</noscript></div>
+<div class="cover" aria-hidden="true"><img src="./fieldwork.webp" alt=""></div></section>
+<section id="desk" hidden aria-label="Funding opportunities">
+<div class="titlebar"><div><div class="overline">RODDY FIELD SERVICES &amp; RODDY.WORLD</div><h1>Funding opportunities</h1></div><div class="date">Sponsor review<br><strong>December 13, 2026</strong></div></div>
+<div id="summary" class="summary"></div>
+<section class="controls" aria-label="Filter opportunities"><div class="tabs" role="group" aria-label="Business"><button data-biz="All" aria-pressed="true">Both businesses</button><button data-biz="RODDY Field Services" aria-pressed="false">RODDY Field Services</button><button data-biz="RODDY.world" aria-pressed="false">RODDY.world</button></div>
+<div class="filtergrid"><label>Find a grant<input type="search" id="search" placeholder="Search programs, sponsors or keywords"></label><label>Application status<select id="status"><option value="">All statuses</option></select></label><label>Funding type<select id="category"><option value="">All types</option></select></label><label>Order<select id="order"><option value="priority">Recommended first</option><option value="alpha">Program A–Z</option><option value="sponsor">Sponsor A–Z</option></select></label></div></section>
+<div class="results-head"><h2 id="count" aria-live="polite"></h2><button id="reset" class="textbutton" hidden>Clear filters</button></div>
+<div id="list"></div>
+</section>
+</main></body></html>
